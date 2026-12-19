@@ -1907,12 +1907,12 @@
      <div class="project-body-inner">
       <p class="project-text">Implementation of Dijkstra's shortest path algorithm in C, applied to a weighted grid representing a terrain heightmap. The project goes beyond the classic algorithm: the cost function incorporates both Euclidean distance between grid nodes and positive elevation gain, so the computed path reflects real traversal effort across varying terrain.</p>
 
-      <p class="project-text">The program takes a <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">.grille</code> file as input — encoding the terrain's width, depth, and altitude values — then visualises the grid and the computed optimal path in an interactive SDL2 window. Several terrain presets were included: a flat grid, a walled maze (<em>murs.grille</em>), and a mountain landscape (<em>montagne1.grille</em>).</p>
+      <p class="project-text">The program takes a <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">.grille</code> file as input — encoding the terrain's width, depth, and altitude values — then visualizes the grid and the computed optimal path in an interactive SDL2 window. Several terrain presets were included: a flat grid, a walled maze (<em>murs.grille</em>), and a mountain landscape (<em>montagne1.grille</em>).</p>
 
       <div class="sub-label">Architecture & Key Modules</div>
       <ul class="skill-list">
         <li><strong>dijkstra.c/.h</strong> — Core algorithm: priority-queue loop, cost computation (distance + elevation gain), recursive path reconstruction via <em>construire_chemin_vers</em>.</li>
-        <li><strong>grille.c/.h</strong> — Heightmap data structure (width × depth float array), neighbour retrieval with altitude-threshold filtering.</li>
+        <li><strong>grille.c/.h</strong> — Heightmap data structure (width × depth float array), neighbor retrieval with altitude-threshold filtering.</li>
         <li><strong>liste_noeud.c/.h</strong> — Linked-list of nodes storing coordinates, predecessor, and cumulative cost; used as both the to-visit queue and the visited set.</li>
         <li><strong>app.c + SDL2</strong> — Graphical rendering pipeline: viewport, window management, animated path highlight, mouse/keyboard event loop.</li>
         <li><strong>grille_file.c</strong> — File I/O to load terrain grids from disk; includes a random terrain generator.</li>
@@ -1936,7 +1936,7 @@
     </div>
     <div class="project-body">
      <div class="project-body-inner">
-      <p class="project-text">Design and deployment of a complete, virtualised ISP (Internet Service Provider) infrastructure using YANE — a Linux-based network emulation environment running Docker containers and network namespaces. The architecture mirrors a real-world FAI: a redundant core network, two client LANs behind configurable boxes, DMZ zones hosting a web server and a DNS server, and full inter-network routing.</p>
+      <p class="project-text">Design and deployment of a complete, virtualized ISP (Internet Service Provider) infrastructure using YANE — a Linux-based network emulation environment running Docker containers and network namespaces. The architecture mirrors a real-world FAI: a redundant core network, two client LANs behind configurable boxes, DMZ zones hosting a web server and a DNS server, and full inter-network routing.</p>
 
       <p class="project-text">All addressing used a personal IP block assigned at project launch (<code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">42.6.251.0/24</code>), carefully subneted across every segment. The project was validated through a live oral demonstration with hands-on testing of every service.</p>
 
@@ -1951,7 +1951,7 @@
       </ul>
 
       <div class="sub-label">Reflection</div>
-      <p class="project-text">This was my first end-to-end infrastructure project — building every layer from addressing to application services. The most challenging part was getting RIP to converge correctly while iptables rules didn't block legitimate return traffic. Working in a virtualised environment closely resembling real equipment (Docker + Linux namespaces) gave me a solid, practical foundation in network administration that complements the theoretical coursework.</p>
+      <p class="project-text">This was my first end-to-end infrastructure project — building every layer from addressing to application services. The most challenging part was getting RIP to converge correctly while iptables rules didn't block legitimate return traffic. Working in a virtualized environment closely resembling real equipment (Docker + Linux namespaces) gave me a solid, practical foundation in network administration that complements the theoretical coursework.</p>
      </div>
     </div>
   </div>
@@ -1969,13 +1969,13 @@
      <div class="project-body-inner">
       <p class="project-text">NutriCoach is a full Java Swing desktop application for metabolic self-regulation through the balance of nutrition, sport, and wellbeing. Built over three Agile iterations by a team of 8, the project covers nutritional goal calculation (Harris-Benedict formula), weekly sport planning, statistical tracking with a logarithmic evolution model, and a multi-role user account system — all persisted to CSV and flat-file storage with no external database dependency.</p>
 
-      <p class="project-text">My personal contribution centred on the <strong>assistantNutritionnel</strong> module — a polymorphic food class hierarchy (<em>Aliment → AlimentPesable / AlimentLiquide / AlimentProportion</em>), a recipe filtering engine, and dynamic portion adjustment to meet the daily caloric target. In iteration 3 I also led the architectural refactoring of <em>FctAppModules</em> and <em>GestionFichier</em> to separate static profile data from dynamic tracking history, resolving team-wide Git conflicts.</p>
+      <p class="project-text">My personal contribution centered on the <strong>assistantNutritionnel</strong> module — a polymorphic food class hierarchy (<em>Aliment → AlimentPesable / AlimentLiquide / AlimentProportion</em>), a recipe filtering engine, and dynamic portion adjustment to meet the daily caloric target. In iteration 3 I also led the architectural refactoring of <em>FctAppModules</em> and <em>GestionFichier</em> to separate static profile data from dynamic tracking history, resolving team-wide Git conflicts.</p>
 
       <div class="sub-label">Key Skills</div>
       <ul class="skill-list">
         <li><strong>Object-Oriented Design</strong> — Polymorphism, abstract classes, design patterns: Façade (FctAppModules), Strategy + Observer (BlindMode), CardLayout navigation.</li>
         <li><strong>Java Swing UI</strong> — Multi-page application with JFrame, CardLayout, dynamic theming (light/dark), custom date fields, real-time filtering and responsive image display.</li>
-        <li><strong>Mathematical Modelling</strong> — Logarithmic weight-evolution curve f(x) = ln(x) replacing linear model; streak algorithm for consecutive workout tracking.</li>
+        <li><strong>Mathematical Modeling</strong> — Logarithmic weight-evolution curve f(x) = ln(x) replacing linear model; streak algorithm for consecutive workout tracking.</li>
         <li><strong>Agile / SVN</strong> — 3 iterations with individual iteration reports, team point scoring, full repository restructuring between sprints.</li>
         <li><strong>Data Persistence</strong> — CSV-based recipe and sport databases, per-user flat-file accounts, dynamic graphique.png generation at runtime.</li>
         <li><strong>Accessibility</strong> — BlindMode via Strategy pattern: switchable numeric vs. screen-reader-friendly display without modifying existing UI classes.</li>
@@ -2011,7 +2011,7 @@
 
       <div class="sub-label">Implementation Steps</div>
       <ul class="skill-list">
-        <li><strong>TP1 — Processes</strong> — Main read-eval loop, <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">fork</code> + <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">execvp</code> for command execution, <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">waitpid</code> for synchronisation, built-in <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">exit</code>.</li>
+        <li><strong>TP1 — Processes</strong> — Main read-eval loop, <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">fork</code> + <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">execvp</code> for command execution, <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">waitpid</code> for synchronization, built-in <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">exit</code>.</li>
         <li><strong>TP2 & TP3 — Signals</strong> — Signal handling with <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">sigaction</code>: SIGINT/SIGCHLD, background process management (<code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">&</code>), zombie reaping.</li>
         <li><strong>TP4 — Redirections</strong> — I/O redirections (<code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">&gt;</code> / <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">&lt;</code>) via <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">open</code> + <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">dup2</code>, file descriptor management in child processes.</li>
         <li><strong>TP5 & TP6 — Pipes & Select</strong> — Command chaining with <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">pipe</code> + <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">dup2</code> for piped fragments, multiplexed I/O with <code style="font-family:monospace;font-size:12px;background:rgba(107,191,142,0.1);padding:2px 6px;border-radius:4px;">select</code>.</li>
@@ -2307,9 +2307,9 @@
           <p class="mrm-carbon-sub">Emissions of my round trips, against the 6-tonne CO₂e cap set by the N7 regulation.</p>
           <div class="mrm-bar" aria-hidden="true"><span id="mrmBarJP"></span><span id="mrmBarKRK"></span></div>
           <ul class="mrm-rows">
-            <li><span>Japan</span><b id="mrmJP">To be calculated</b></li>
-            <li><span>Kraków</span><b id="mrmKRK">To be calculated</b></li>
-            <li><span>Total</span><b id="mrmTotal">—</b></li>
+            <li><span>Japan</span><b id="mrmJP">3457 kg CO₂e </b></li>
+            <li><span>Kraków</span><b id="mrmKRK">581 kg CO₂e</b></li>
+            <li><span>Total</span><b id="mrmTotal">4038 kg CO₂e</b></li>
           </ul>
           <a class="mrm-link" href="https://agirpourlatransition.ademe.fr/particuliers/bureau/deplacements/calculer-emissions-carbone-trajets" target="_blank" rel="noopener">Method: ADEME trip emissions calculator →</a>
         </div>
