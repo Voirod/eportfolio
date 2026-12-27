@@ -2034,6 +2034,75 @@
 
 </div>
     <!-- FORMATION -->
+<!-- PREPA -->
+    <style>
+      .semester-grid.prepa { grid-template-columns: repeat(4, 1fr); }
+      .prepa .sem { border-bottom: none; }
+      .prepa .sem:nth-child(3n) { border-right: 1px solid var(--rule); }
+      .prepa .sem:nth-child(4n) { border-right: none; }
+      @media (max-width: 900px) {
+        .semester-grid.prepa { grid-template-columns: 1fr 1fr; }
+        .prepa .sem:nth-child(2n) { border-right: none; }
+        .prepa .sem:nth-child(-n+2) { border-bottom: 1px solid var(--rule); }
+      }
+      @media (max-width: 600px) {
+        .semester-grid.prepa { grid-template-columns: 1fr; }
+        .prepa .sem:nth-child(n) { border-right: none; border-bottom: 1px solid var(--rule); }
+        .prepa .sem:last-child { border-bottom: none; }
+      }
+    </style>
+    <div class="r" style="margin-top:48px;">
+      <div class="sub-label">Formation · INP Preparatory Program</div>
+      <div class="semester-grid prepa">
+        <div class="sem">
+          <div class="sem-num">01</div>
+          <p class="sem-label">Semester 1 (INP Preparatory Program)</p>
+          <ul>
+            <li>Mathematics — Logic, Complex Numbers, Algebra, Sequences, Vector Spaces, Differential Equations</li>
+            <li>Algorithms & Programming — Computer Science Project</li>
+            <li>Physics — Optics, Electrical Circuits, Thermodynamics, Point Mechanics</li>
+            <li>Chemistry & Biology — Structure of Matter, Thermochemistry, Organic Chemistry, Cell Biology</li>
+            <li>Soft & Human Skills (EN · DE · Sport · Careers · Ecological Transition)</li>
+          </ul>
+        </div>
+        <div class="sem">
+          <div class="sem-num">02</div>
+          <p class="sem-label">Semester 2 (INP Preparatory Program)</p>
+          <ul>
+            <li>Mathematics — Calculus, Linear Algebra, Integration, Series, Probability</li>
+            <li>Databases — Numerical Engineering — Computer Science Project</li>
+            <li>Physics — Electrical Circuits, Solid Mechanics, Electromagnetism, Thermodynamics</li>
+            <li>Chemistry & Biology — Solution Chemistry, Kinetics, Genetics & Molecular Biology</li>
+            <li>Soft & Human Skills (EN · DE · Sport · Careers · Ecological Transition)</li>
+          </ul>
+        </div>
+        <div class="sem">
+          <div class="sem-num">03</div>
+          <p class="sem-label">Semester 3 (INP Preparatory Program)</p>
+          <ul>
+            <li>Mathematics — Series, Improper Integrals, Euclidean Spaces, Matrix Reduction, Differential Calculus, Probability</li>
+            <li>Computer Science — Advanced Algorithms, Formal Systems</li>
+            <li>Physics — Wave Mechanics, Fluid Mechanics, Electromagnetism, Transport Phenomena, Wave Optics</li>
+            <li>Chemistry & Biology — Thermochemistry, Electrochemistry, Organic Chemistry & Spectroscopy, Structural Biochemistry, Genetics</li>
+            <li>Soft & Human Skills (EN · DE · Sport · Professional Communication · Ecological Transition)</li>
+          </ul>
+        </div>
+        <div class="sem">
+          <div class="sem-num">04</div>
+          <p class="sem-label">Semester 4 (INP Preparatory Program)</p>
+          <ul>
+            <li>Advanced Programming — Formal Methods</li>
+            <li>Language Theory — Graph Theory</li>
+            <li>Applied Mathematics — Machine Learning</li>
+            <li>Mathematics — Euclidean Spaces, Differential Calculus, Differential Equations</li>
+            <li>Project — Internship at CEA Marcoule</li>
+            <li>Soft & Human Skills (EN · DE · Sport · Project Management)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMATION -->
     <div class="r" style="margin-top:48px;">
       <div class="sub-label">Formation · ENSEEIHT</div>
       <div class="semester-grid">
@@ -2086,26 +2155,26 @@
           </ul>
         </div>
         <div class="sem soon">
-          <div class="sem-num"> 09 / 10</div>
-          <p class="sem-label">Semester 9 (ENSEEIHT)</p>
+          <div class="sem-num">09</div>
+          <p class="sem-label">Semester 9</p>
           <ul>
-            <li>Artificial Intelligence and Multimedia</li>
-            <li>Digital Audio</li>
-            <li>Video Compression, Streaming and Interaction</li>
-            <li>3D Modeling, Compression, Streaming and Interaction</li>
-            <li>Image Processing for Satellite Imagery</li>
-            <li>Computer Vision</li>
-            <li>Augmented Reality</li>
-            <li>Cross-disciplinary Multimedia Project (problem-based learning)</li>
+            <li>Artificial Intelligence & Multimedia</li>
+            <li>Digital Audio — Video Compression & Streaming</li>
+            <li>3D Modeling, Compression & Interaction</li>
+            <li>Satellite Image Processing</li>
+            <li>Computer Vision — Augmented Reality</li>
             <li>Inverse Problems for 3D</li>
+            <li>Cross-disciplinary Multimedia Project</li>
           </ul>
+          <p class="sem-soon">SOON</p>
+        </div>
+        <div class="sem soon">
+          <div class="sem-num">10</div>
+          <p class="sem-label">Semester 10</p>
           <p class="sem-soon">SOON</p>
         </div>
       </div>
     </div>
-
-  </div>
-</section>
 
 <!-- ══════════════ 02 MOBILITY ══════════════ -->
 <section class="section" id="mobility">
